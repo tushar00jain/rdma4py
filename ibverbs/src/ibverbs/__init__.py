@@ -59,7 +59,30 @@ from .enums import (
     WCStatus,
     WROpcode,
 )
-from .helpers import connect_rc, local_qp_info, QPInfo, reg_tensor, tensor_addr_len
+from .helpers import (
+    connect_rc,
+    local_qp_info,
+    QPInfo,
+    register_tensor,
+    reg_tensor,
+    release_tensor_owner,
+    tensor_addr_len,
+)
+from .transfer import (
+    RdmaReadRequest,
+    RdmaTransferBatch,
+    RdmaTransferError,
+    RdmaTransferRequest,
+    RdmaTransferScheduler,
+    RdmaTransferTimeout,
+    RdmaWriteRequest,
+)
+from .transport import (
+    RdmaAccess,
+    RdmaTransport,
+    RdmaTransportFactory,
+    RemoteMemory,
+)
 
 __all__ = [
     "__version__",
@@ -105,8 +128,23 @@ __all__ = [
     "QPInfo",
     "connect_rc",
     "local_qp_info",
+    "register_tensor",
     "reg_tensor",
+    "release_tensor_owner",
     "tensor_addr_len",
+    # high-level connected transport
+    "RdmaAccess",
+    "RdmaTransport",
+    "RdmaTransportFactory",
+    "RemoteMemory",
+    # transfer scheduler
+    "RdmaTransferBatch",
+    "RdmaTransferError",
+    "RdmaTransferRequest",
+    "RdmaTransferScheduler",
+    "RdmaTransferTimeout",
+    "RdmaReadRequest",
+    "RdmaWriteRequest",
 ]
 
 # `ibverbs.cuda` (optional GPUDirect helpers) is intentionally NOT imported

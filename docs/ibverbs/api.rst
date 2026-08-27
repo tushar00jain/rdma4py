@@ -16,6 +16,20 @@ Helpers
    :members:
    :undoc-members:
 
+Connected transport
+-------------------
+
+.. automodule:: ibverbs.transport
+   :members:
+   :undoc-members:
+
+Pipelined RDMA transfers
+------------------------
+
+.. automodule:: ibverbs.transfer
+   :members:
+   :undoc-members:
+
 CUDA
 ----
 
